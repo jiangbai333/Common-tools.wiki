@@ -21,7 +21,8 @@
 - F 返回分钟
 - S 返回秒
 - ms 返回微秒
-- timestamp 返回时间戳
+- long-stamp 返回13位时间戳
+- short-stamp 返回10位时间戳
 
 
 利用 **format** 获取格式化的时间字符串
@@ -34,6 +35,9 @@
 "Y年M月D日".format(); //"2016年11月23日"
 "H时F分S秒 ms微秒".format(); //"11时18分55秒 401微秒"
 "Y年M月D日 H:F:S .ms".format(); //"2016年11月23日 11:18:55 .401"
+
+"long-stamp".format(); //1479889135401
+"short-stamp".format(); //1479889135
 ```
 ###### 1~9位`int`类型参数 代表要获取的时间与当前时间小时数的时间间隔
 ```javascript
